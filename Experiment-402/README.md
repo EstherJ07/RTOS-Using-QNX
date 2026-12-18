@@ -102,7 +102,7 @@ Interrupt received!
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+![Uploading image.png…]()
 
 <br>
 <br>
