@@ -125,7 +125,7 @@ Actual: 4.512345 ms
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+![Uploading image.png…]()
 
 <br>
 <br>
