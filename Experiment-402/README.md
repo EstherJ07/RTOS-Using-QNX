@@ -102,7 +102,7 @@ Interrupt received!
 
 ## Output
 
-![Uploading image.png…]()
+<img width="1065" height="497" alt="image" src="https://github.com/user-attachments/assets/debf6764-218a-4a8f-bae2-695990de114b" />
 
 <br>
 <br>
