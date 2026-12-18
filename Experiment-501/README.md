@@ -549,9 +549,8 @@ RED LED ON
 
 ## Output
 
-**Paste your project output below:**
 
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/188a007f-dd39-4c4f-a99d-fa8fc3104e83" />
+<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/188a007f-dd39-4c4f-a99d-fa8fc3104e83" />
 
 
 ---
