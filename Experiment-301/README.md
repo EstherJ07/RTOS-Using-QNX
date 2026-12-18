@@ -1,4 +1,4 @@
-<img width="473" height="272" alt="image" src="https://github.com/user-attachments/assets/83cc43ef-c5c4-41e8-bd2c-7ca6dc910783" /><img width="793" height="381" alt="image" src="https://github.com/user-attachments/assets/edfa9dae-102a-4047-8dd2-c4247f603aec" /># Experiment-301 : Message Passing between Client and Server in QNX
+# Experiment-301 : Message Passing between Client and Server in QNX
 
 ---
 
