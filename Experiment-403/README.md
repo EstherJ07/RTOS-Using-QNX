@@ -125,7 +125,7 @@ Actual: 4.512345 ms
 
 ## Output
 
-![Uploading image.png…]()
+<img width="491" height="265" alt="image" src="https://github.com/user-attachments/assets/92cdb841-93cc-4081-a3cd-c63739ea447b" />
 
 <br>
 <br>
