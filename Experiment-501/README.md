@@ -497,7 +497,7 @@ int main(void)
 | GitHub Repository Link | [QNX-Temperature-Monitoring-System](https://github.com/EstherJ07/QNX-Temperature-Monitoring-System) |
 | Branch | main |
 | Folder with the source code | Root directory (`/`) |
-| QR Code of the Repository | <img src=<img width="387" height="392" alt="image" src="https://github.com/user-attachments/assets/26e2087a-9617-4d12-9ca7-d346a890b153" /> width="120"> |
+| QR Code of the Repository | <img src="https://github.com/user-attachments/assets/96cf298b-fedc-436f-b87e-d0b998a0f1bf" width="120" alt="Repository QR Code"> |
 
 **Files in the repository**
 
@@ -505,7 +505,7 @@ int main(void)
 |---|---|
 | main.c | Contains the Embedded C source code for temperature monitoring and LED control. |
 | README.md | Contains the project description, requirements, architecture and implementation details. |
-| qr_code.png | <img src=<img width="387" height="392" alt="image" src="https://github.com/user-attachments/assets/26e2087a-9617-4d12-9ca7-d346a890b153" /> width="120"> |
+| qr_code.png | <img src="https://github.com/user-attachments/assets/96cf298b-fedc-436f-b87e-d0b998a0f1bf" width="120" alt="Repository QR Code"> |
 
 **Get the code**
 
