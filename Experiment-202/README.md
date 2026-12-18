@@ -124,7 +124,7 @@ Final Counter Value = 10
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="1242" height="717" alt="image" src="https://github.com/user-attachments/assets/bd96e1dd-81dd-47ff-8dce-d09432f7aaae" />
 
 <br>
 <br>
