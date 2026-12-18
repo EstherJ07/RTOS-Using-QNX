@@ -1,4 +1,4 @@
-# Experiment-301 : Message Passing between Client and Server in QNX
+<img width="473" height="272" alt="image" src="https://github.com/user-attachments/assets/83cc43ef-c5c4-41e8-bd2c-7ca6dc910783" /><img width="793" height="381" alt="image" src="https://github.com/user-attachments/assets/edfa9dae-102a-4047-8dd2-c4247f603aec" /># Experiment-301 : Message Passing between Client and Server in QNX
 
 ---
 
@@ -167,7 +167,11 @@ Result received = 20
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="445" height="213" alt="image" src="https://github.com/user-attachments/assets/c63e7f9b-b206-4876-9865-a36c9cbf4cff" />
+<img width="793" height="381" alt="image" src="https://github.com/user-attachments/assets/99488808-4cc6-4a9d-bdfe-d0eb557756f4" />
+<img width="473" height="272" alt="image" src="https://github.com/user-attachments/assets/69e127c7-b6a5-4997-be58-56d34d98dd2f" />
+
+
 
 <br>
 <br>
