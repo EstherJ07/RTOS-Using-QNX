@@ -170,7 +170,9 @@ Process B: Received message: Hello from QNX Process A!
 
 ## Output
 
-<!-- Student: paste your output screenshots here (writer terminal and reader terminal), e.g. ![Output Image](output.png) -->
+<img width="892" height="210" alt="image" src="https://github.com/user-attachments/assets/44c2c1b6-f799-44ca-b29b-d04797f8107e" />
+<img width="1052" height="273" alt="image" src="https://github.com/user-attachments/assets/98bf70bb-5d47-45bc-85d7-79f494bf2eaf" />
+
 
 <br>
 <br>
