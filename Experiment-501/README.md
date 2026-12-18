@@ -551,9 +551,8 @@ RED LED ON
 
 **Paste your project output below:**
 
-1. Screenshot of the program execution in the QNX terminal.
-2. Photograph of the Raspberry Pi 4 connected to the DHT11 sensor and three LEDs.
-3. Photographs showing the green, yellow and red LED conditions, if available.
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/188a007f-dd39-4c4f-a99d-fa8fc3104e83" />
+
 
 ---
 
